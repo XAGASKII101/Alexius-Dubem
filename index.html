@@ -147,94 +147,40 @@
 
   <div class="container">
     <main>
-      <!-- HERO SECTION (MARCELO DESIGN X STYLE) -->
+      <!-- HERO SECTION -->
       <section id="home" class="hero" data-animate aria-label="Introduction">
-        <div class="hero-content-col">
+        <div>
           <div class="avail-badge">
-            <span class="dot-pulse"></span>
-            <span>SYSTEM ONLINE · AVAILABLE FOR SELECT COMMISSIONS</span>
+            <span class="dot"></span>
+            Always available for select projects
           </div>
-          <h1 class="hero-headline">
-            Engineering digital systems that <span class="cinematic-gradient-text">feel considered</span>.
+          <h1>
+            Engineering digital systems that <span class="accent-text">feel considered</span>.
           </h1>
           <p class="hero-subtitle">
-            Full-stack systems architect crafting high-craft, cinematic web applications, offline-first platforms, and high-throughput backends.
+            I design, architect, and ship high-craft software — from responsive user interfaces to high-throughput backends.
           </p>
           <div class="hero-cta-group">
             <a href="/contact" class="btn-solid">
-              <i class="fa-solid fa-bolt"></i> Start Project
+              Start Project <i class="fa-solid fa-arrow-up-right"></i>
             </a>
             <a href="#projects" class="btn-outline">
-              <i class="fa-solid fa-layer-group"></i> Explore Works
+              View Work <i class="fa-solid fa-arrow-down"></i>
             </a>
-            <button class="sound-toggle-btn" id="soundToggle" aria-label="Toggle UI Sound FX" title="Toggle Tactile Audio Feedback">
-              <i class="fa-solid fa-volume-high"></i> <span class="sound-label">AUDIO: ON</span>
-            </button>
           </div>
-          <div class="hero-telemetry-strip">
-            <div class="telemetry-item">
-              <span class="telemetry-label">REGION:</span>
-              <span class="telemetry-value">LAGOS // GLOBAL</span>
-            </div>
-            <div class="telemetry-divider">/</div>
-            <div class="telemetry-item">
-              <span class="telemetry-label">LATENCY:</span>
-              <span class="telemetry-value text-accent">&lt; 15ms</span>
-            </div>
-            <div class="telemetry-divider">/</div>
-            <div class="telemetry-item">
-              <span class="telemetry-label">RUNTIME:</span>
-              <span class="telemetry-value">60 FPS CHROMATIC</span>
-            </div>
-          </div>
-          <div class="handwritten-callout" style="justify-content: flex-start; margin-top: 20px;">
-            <span class="font-hand rotate-left">no fluff, just high-craft code.</span>
+          <div class="handwritten-callout" style="justify-content: flex-start; margin-top: 18px;">
+            <span class="font-hand rotate-left">no fluff, just code.</span>
           </div>
         </div>
 
-        <!-- 3D INTERACTIVE HOLOGRAPHIC STAGE (MARCELO STYLE) -->
-        <div class="hero-visual-col">
-          <div class="bento-hero-stage" id="hero3DStage">
-            <div class="hero-stage-sheen"></div>
-            
-            <!-- 3D Interactive Canvas: Silky Smooth Glowing Holographic Wireframe Core -->
-            <div class="hero-canvas-wrap">
-              <canvas id="heroHoloCanvas"></canvas>
-            </div>
-
-            <!-- Foreground Glass HUD Card -->
-            <div class="hero-hud-card">
-              <div class="hud-topbar">
-                <span class="hud-tag"><span class="hud-dot"></span> DEV_CORE v2.6</span>
-                <span class="hud-spec">TS · PY · REACT</span>
-              </div>
-              <div class="hud-avatar-box">
-                <div class="hud-corner top-l"></div>
-                <div class="hud-corner top-r"></div>
-                <div class="hud-corner bot-l"></div>
-                <div class="hud-corner bot-r"></div>
-                <img src="me.jpg" alt="Alexius Dubem - Software Developer and Systems Architect" class="hud-avatar-img">
-                <div class="hud-scanline"></div>
-              </div>
-              <div class="hud-footer">
-                <span class="hud-name">ALEXIUS DUBEM</span>
-                <span class="hud-role">SYSTEMS ARCHITECT</span>
-              </div>
-            </div>
-
-            <!-- Floating 3D Micro Glass Badges -->
-            <div class="float-badge float-badge-1">
-              <i class="fa-solid fa-cube"></i> High-Throughput APIs
-            </div>
-            <div class="float-badge float-badge-2">
-              <i class="fa-solid fa-shield-halved"></i> Offline-First PWA
-            </div>
-            <div class="float-badge float-badge-3">
-              <i class="fa-solid fa-bolt"></i> 60fps Micro-Interactions
+        <div style="display: flex; flex-direction: column; align-items: center; position: relative;">
+          <div class="hero-photo-box">
+            <div class="photo-frame">
+              <img src="me.jpg" alt="Alexius Dubem - Software Developer and Systems Architect">
             </div>
           </div>
-          <p class="hero-hud-telemetry-text">
-            [INTERACTIVE 3D HUD // TILT & HOVER ENABLED]
+          <p style="color: var(--text-muted); font-family: var(--font-mono); font-size: 12px; margin-top: 16px; text-align: center;">
+            [NG // LAGOS] — FOCUSED ON SPEED & QUALITY
           </p>
         </div>
       </section>
@@ -255,18 +201,18 @@
         </div>
       </div>
 
-      <!-- 02 FEATURED PROJECTS SHOWCASE (MARCELO DESIGN X BENTO GRID) -->
+      <!-- 02 FEATURED PROJECTS SHOWCASE -->
       <section id="projects" data-animate aria-label="Featured Projects">
         <div class="section-head">
           <span class="font-hand rotate-left">Selected work</span>
-          <h2 class="sec-title">Recent Works</h2>
-          <p class="sec-desc">Cinematic architectures across offline-first event tech, financial terminals, and distributed cloud systems.</p>
+          <h2 class="sec-title">Recent Projects</h2>
+          <p class="sec-desc">A mix of web applications, mobile platforms, and system architectures.</p>
         </div>
 
         <!-- CATEGORY FILTER TABS -->
         <div class="filter-tabs-wrapper">
           <div class="filter-tabs">
-            <button class="filter-btn active" data-filter="all">All Systems</button>
+            <button class="filter-btn active" data-filter="all">All</button>
             <button class="filter-btn" data-filter="event-tech">Event Tech</button>
             <button class="filter-btn" data-filter="fintech">FinTech</button>
             <button class="filter-btn" data-filter="enterprise-it">Enterprise IT</button>
@@ -274,247 +220,92 @@
           </div>
         </div>
 
-        <!-- ASYMMETRICAL MARCELO BENTO UI GRID -->
-        <div class="projects-bento" id="projectsBento">
-          
-          <!-- Bento 1 (Span 8): Gridless - Offline-First Event Platform with Live QR Scanner Simulator -->
-          <div class="bento-card bento-span-8" data-category="event-tech" data-project-id="gridless">
-            <div class="bento-inner">
-              <div class="bento-card-header">
-                <div class="bento-badge-group">
-                  <span class="bento-badge"><i class="fa-solid fa-qrcode"></i> OFFLINE-FIRST EVENT TECH</span>
-                  <span class="bento-status-pill"><span class="pulse-dot"></span> PRODUCTION READY</span>
-                </div>
-                <button class="bento-inspect-btn" aria-label="Inspect Gridless architecture">
-                  <span>Inspect Spec</span> <i class="fa-solid fa-arrow-up-right"></i>
-                </button>
+        <div class="projects-grid">
+          <!-- Project 1: Gridless -->
+          <div class="project-card" data-category="event-tech">
+            <div class="project-img-box">
+              <img src="images/gridless.png" alt="Gridless - Offline-First Event Ticketing Platform">
+            </div>
+            <div class="project-content">
+              <div class="project-header-row">
+                <span class="project-badge">OFFLINE-FIRST EVENT TECH</span>
+                <span class="arrow-icon-btn"><i class="fa-solid fa-arrow-up-right"></i></span>
               </div>
-
-              <!-- Interactive Live QR Simulator Stage -->
-              <div class="bento-interactive-stage qr-simulator-stage">
-                <div class="sim-scan-area">
-                  <div class="sim-qr-box" id="simQrBox">
-                    <img src="images/gridless.png" alt="Gridless Platform Screenshot" class="bento-bg-preview">
-                    <div class="qr-hologram-overlay">
-                      <div class="qr-target-frame">
-                        <div class="corner-bracket c-tl"></div>
-                        <div class="corner-bracket c-tr"></div>
-                        <div class="corner-bracket c-bl"></div>
-                        <div class="corner-bracket c-br"></div>
-                        <div class="qr-matrix-icon"><i class="fa-solid fa-qrcode"></i></div>
-                        <div class="qr-scan-laser" id="qrScanLaser"></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Live Telemetry Readout Console -->
-                <div class="sim-console">
-                  <div class="sim-console-header">
-                    <span class="console-title"><i class="fa-solid fa-terminal"></i> OFFLINE VERIFIER TELEMETRY</span>
-                    <button class="sim-trigger-btn" id="simulateScanBtn">
-                      <i class="fa-solid fa-play"></i> SIMULATE PASS SCAN
-                    </button>
-                  </div>
-                  <div class="sim-terminal-log" id="simTerminalLog">
-                    <div class="log-line text-muted">[SYS] OFFLINE CACHE ENCRYPTED (AES-256)</div>
-                    <div class="log-line text-muted">[SYS] CAMERA SCANNER STANDBY...</div>
-                    <div class="log-line text-accent">[READY] TAP "SIMULATE PASS SCAN" TO TEST VERIFICATION</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="bento-card-body">
-                <h3 class="bento-title">Gridless</h3>
-                <p class="bento-desc">
-                  Offline-first ticketing & attendee validation engine. Allows organizers to sell tickets and instantly scan & cryptographically validate guest passes with zero internet connectivity.
-                </p>
-                <div class="bento-tags-row">
-                  <span class="bento-tag">TypeScript</span>
-                  <span class="bento-tag">Next.js</span>
-                  <span class="bento-tag">IndexedDB & PWA</span>
-                  <span class="bento-tag">Node.js</span>
-                  <span class="bento-tag">ECDSA Signatures</span>
-                </div>
+              <h3 class="project-title">Gridless</h3>
+              <p class="project-desc">Offline-first event ticketing and attendee validation platform. Allows event organizers to create events, sell tickets, and instantly scan & validate guest QR passes — even when network connectivity goes completely down.</p>
+              <div class="project-tags">
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">React / Next.js</span>
+                <span class="project-tag">PWA & Offline QR</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Instant Payouts</span>
               </div>
             </div>
           </div>
 
-          <!-- Bento 2 (Span 4): ARK Global - FinTech Market Terminal -->
-          <div class="bento-card bento-span-4" data-category="fintech" data-project-id="ark-global">
-            <div class="bento-inner">
-              <div class="bento-card-header">
-                <div class="bento-badge-group">
-                  <span class="bento-badge"><i class="fa-solid fa-chart-line"></i> FINTECH / TRADING TERMINAL</span>
-                </div>
-                <button class="bento-inspect-btn" aria-label="Inspect ARK Global">
-                  <i class="fa-solid fa-arrow-up-right"></i>
-                </button>
+          <!-- Project 2: ARK Global -->
+          <div class="project-card" data-category="fintech">
+            <div class="project-img-box">
+              <img src="images/ark-global.png" alt="ARK Global Investment Connection UI Mockup">
+            </div>
+            <div class="project-content">
+              <div class="project-header-row">
+                <span class="project-badge">FINTECH CONCEPT / UI MOCKUP</span>
+                <span class="arrow-icon-btn"><i class="fa-solid fa-arrow-up-right"></i></span>
               </div>
-
-              <!-- Interactive Real-Time Chart Visualizer -->
-              <div class="bento-interactive-stage fintech-stage">
-                <div class="fintech-ticker-hud">
-                  <div class="ticker-left">
-                    <span class="ticker-symbol">ARK / USD</span>
-                    <span class="ticker-price" id="arkTickerPrice">$1,842.60</span>
-                  </div>
-                  <span class="ticker-change" id="arkTickerChange">+14.82% ▲</span>
-                </div>
-                <div class="fintech-chart-canvas-wrap">
-                  <canvas id="fintechChartCanvas"></canvas>
-                </div>
-                <div class="fintech-order-book">
-                  <div class="ob-row bid"><span>BID</span> <span>$1,842.40</span> <span class="vol">4.2M</span></div>
-                  <div class="ob-row ask"><span>ASK</span> <span>$1,842.80</span> <span class="vol">3.8M</span></div>
-                </div>
-              </div>
-
-              <div class="bento-card-body">
-                <h3 class="bento-title">ARK Global Terminal</h3>
-                <p class="bento-desc">
-                  Global equities connection platform prototype with real-time multi-market pricing visualization and high-frequency portfolio telemetry.
-                </p>
-                <div class="bento-tags-row">
-                  <span class="bento-tag">React</span>
-                  <span class="bento-tag">TypeScript</span>
-                  <span class="bento-tag">State Engine</span>
-                  <span class="bento-tag">Tailwind</span>
-                </div>
+              <h3 class="project-title">ARK Global Investment Connection</h3>
+              <p class="project-desc">Global equities trading and investment connection platform mockup & interactive UI prototype. Built to explore multi-continent stock trading workflows, real-time market pricing visualization, and portfolio sector metrics.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">UI Mockup / Prototype</span>
+                <span class="project-tag">Tailwind CSS</span>
+                <span class="project-tag">State Engine</span>
               </div>
             </div>
           </div>
 
-          <!-- Bento 3 (Span 6): Smart-Eches - Enterprise IT & IoT Cloud Hub -->
-          <div class="bento-card bento-span-6" data-category="enterprise-it" data-project-id="smart-eches">
-            <div class="bento-inner">
-              <div class="bento-card-header">
-                <div class="bento-badge-group">
-                  <span class="bento-badge"><i class="fa-solid fa-network-wired"></i> SMART CLOUD & IOT INFRA</span>
-                </div>
-                <button class="bento-inspect-btn" aria-label="Inspect Smart-Eches">
-                  <i class="fa-solid fa-arrow-up-right"></i>
-                </button>
+          <!-- Project 3: Smart-Eches -->
+          <div class="project-card" data-category="enterprise-it">
+            <div class="project-img-box">
+              <img src="images/smart-eches.png" alt="Smart-Eches IT Solutions Platform">
+            </div>
+            <div class="project-content">
+              <div class="project-header-row">
+                <span class="project-badge">SMART TECH & ENTERPRISE IT</span>
+                <span class="arrow-icon-btn"><i class="fa-solid fa-arrow-up-right"></i></span>
               </div>
-
-              <!-- Interactive IoT Controls & Server Ping Matrix -->
-              <div class="bento-interactive-stage iot-stage">
-                <div class="iot-nodes-grid">
-                  <div class="iot-node-pill active" data-node="cctv">
-                    <span class="node-icon"><i class="fa-solid fa-video"></i></span>
-                    <div class="node-meta">
-                      <span class="node-title">CCTV MESH</span>
-                      <span class="node-status text-accent">16/16 ONLINE</span>
-                    </div>
-                    <span class="node-toggle"><i class="fa-solid fa-toggle-on"></i></span>
-                  </div>
-                  <div class="iot-node-pill active" data-node="solar">
-                    <span class="node-icon"><i class="fa-solid fa-solar-panel"></i></span>
-                    <div class="node-meta">
-                      <span class="node-title">SOLAR ARRAY</span>
-                      <span class="node-status text-accent">4.8 kW / 98%</span>
-                    </div>
-                    <span class="node-toggle"><i class="fa-solid fa-toggle-on"></i></span>
-                  </div>
-                  <div class="iot-node-pill active" data-node="edge">
-                    <span class="node-icon"><i class="fa-solid fa-server"></i></span>
-                    <div class="node-meta">
-                      <span class="node-title">EDGE NODE</span>
-                      <span class="node-status text-accent">PING: 8ms</span>
-                    </div>
-                    <span class="node-toggle"><i class="fa-solid fa-toggle-on"></i></span>
-                  </div>
-                  <div class="iot-node-pill active" data-node="fiber">
-                    <span class="node-icon"><i class="fa-solid fa-wifi"></i></span>
-                    <div class="node-meta">
-                      <span class="node-title">UPLINK FIBER</span>
-                      <span class="node-status text-accent">1.2 Gbps DED</span>
-                    </div>
-                    <span class="node-toggle"><i class="fa-solid fa-toggle-on"></i></span>
-                  </div>
-                </div>
-                <div class="iot-telemetry-banner">
-                  <span><i class="fa-solid fa-shield-halved"></i> 24/7 CLOUD TELEMETRY DISPATCH ACTIVE</span>
-                  <span class="uptime-badge">99.99% UPTIME</span>
-                </div>
-              </div>
-
-              <div class="bento-card-body">
-                <h3 class="bento-title">Smart-Eches Cloud & IoT</h3>
-                <p class="bento-desc">
-                  Enterprise IT solutions platform for corporate network architecture, surveillance telemetry, and residential renewable solar automation.
-                </p>
-                <div class="bento-tags-row">
-                  <span class="bento-tag">Full-Stack</span>
-                  <span class="bento-tag">IoT Mesh</span>
-                  <span class="bento-tag">Cloud Infrastructure</span>
-                  <span class="bento-tag">Microservices</span>
-                </div>
+              <h3 class="project-title">Smart-Eches</h3>
+              <p class="project-desc">Enterprise IT solutions and home automation platform. Designed for managing residential CCTV & solar deployments, cloud computing services, and enterprise networking infrastructure with 24/7 support telemetry.</p>
+              <div class="project-tags">
+                <span class="project-tag">Full-Stack Dev</span>
+                <span class="project-tag">Cloud Infrastructure</span>
+                <span class="project-tag">IoT & Networking</span>
+                <span class="project-tag">Modern UI</span>
               </div>
             </div>
           </div>
 
-          <!-- Bento 4 (Span 6): Aikon Commercial - Energy Operations Portal -->
-          <div class="bento-card bento-span-6" data-category="energy" data-project-id="aikon-commercial">
-            <div class="bento-inner">
-              <div class="bento-card-header">
-                <div class="bento-badge-group">
-                  <span class="bento-badge"><i class="fa-solid fa-oil-well"></i> ENERGY / COMMODITY LOGISTICS</span>
-                </div>
-                <button class="bento-inspect-btn" aria-label="Inspect Aikon Commercial">
-                  <i class="fa-solid fa-arrow-up-right"></i>
-                </button>
+          <!-- Project 4: Aikon Commercial -->
+          <div class="project-card" data-category="energy">
+            <div class="project-img-box">
+              <img src="images/aikon-commercial.png" alt="Aikon Commercial Energy & Oil Sector Portal">
+            </div>
+            <div class="project-content">
+              <div class="project-header-row">
+                <span class="project-badge">ENERGY / OIL & GAS SECTOR</span>
+                <span class="arrow-icon-btn"><i class="fa-solid fa-arrow-up-right"></i></span>
               </div>
-
-              <!-- Interactive Energy Pipeline Telemetry -->
-              <div class="bento-interactive-stage energy-stage">
-                <div class="energy-flow-visualizer">
-                  <div class="flow-node">
-                    <i class="fa-solid fa-oil-well"></i>
-                    <span>UPSTREAM</span>
-                  </div>
-                  <div class="flow-line"><span class="flow-pulse"></span></div>
-                  <div class="flow-node highlight">
-                    <i class="fa-solid fa-ship"></i>
-                    <span>TRANSIT</span>
-                  </div>
-                  <div class="flow-line"><span class="flow-pulse delay"></span></div>
-                  <div class="flow-node">
-                    <i class="fa-solid fa-industry"></i>
-                    <span>OFFLOAD</span>
-                  </div>
-                </div>
-                <div class="energy-kpi-row">
-                  <div class="kpi-box">
-                    <span class="kpi-num">42,800</span>
-                    <span class="kpi-lbl">BARRELS IN TRANSIT</span>
-                  </div>
-                  <div class="kpi-box">
-                    <span class="kpi-num text-accent">99.2%</span>
-                    <span class="kpi-lbl">FULFILLMENT ACCURACY</span>
-                  </div>
-                  <div class="kpi-box">
-                    <span class="kpi-num">&lt; 4hr</span>
-                    <span class="kpi-lbl">DISPATCH SLA</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="bento-card-body">
-                <h3 class="bento-title">Aikon Commercial Ventures</h3>
-                <p class="bento-desc">
-                  Industrial supply operations portal for upstream & downstream energy logistics, streamlined corporate RFQ processing, and fleet tracking.
-                </p>
-                <div class="bento-tags-row">
-                  <span class="bento-tag">System Architecture</span>
-                  <span class="bento-tag">Industrial Procurement</span>
-                  <span class="bento-tag">REST APIs</span>
-                  <span class="bento-tag">Enterprise Auth</span>
-                </div>
+              <h3 class="project-title">Aikon Commercial Ventures</h3>
+              <p class="project-desc">Upstream & downstream oil and gas sector supply operations portal. Built to streamline industrial equipment procurement, commercial energy service catalogs, and enterprise quote requests for major corporate clients.</p>
+              <div class="project-tags">
+                <span class="project-tag">Full-Stack Architecture</span>
+                <span class="project-tag">Industrial Procurement</span>
+                <span class="project-tag">REST APIs</span>
+                <span class="project-tag">Corporate Web</span>
               </div>
             </div>
           </div>
-
         </div>
 
         <div class="handwritten-callout">
@@ -759,61 +550,6 @@
           </div>
         </div>
       </section>
-
-      <!-- CINEMATIC PROJECT INSPECTION MODAL (MARCELO DESIGN X STYLE) -->
-      <div class="cinematic-modal-overlay" id="projectModal" aria-hidden="true" role="dialog">
-        <div class="cinematic-modal-backdrop" id="modalBackdrop"></div>
-        <div class="cinematic-modal-window">
-          <div class="modal-top-bar">
-            <div class="modal-title-wrap">
-              <span class="modal-status-dot"></span>
-              <span class="modal-sys-code" id="modalSysCode">SPECIFICATION // VIEW</span>
-            </div>
-            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Preview (ESC)">
-              <i class="fa-solid fa-xmark"></i>
-            </button>
-          </div>
-          
-          <div class="modal-content-scroll">
-            <div class="modal-hero-preview">
-              <img id="modalPreviewImg" src="" alt="Project Preview">
-              <div class="modal-preview-glow"></div>
-            </div>
-
-            <div class="modal-details-grid">
-              <div class="modal-left">
-                <h2 id="modalTitle" class="modal-project-title">Project Title</h2>
-                <p id="modalDesc" class="modal-project-desc">Project description goes here.</p>
-                
-                <div class="modal-meta-section">
-                  <h4>System Architecture & Engineering Highlights</h4>
-                  <ul class="modal-specs-list" id="modalSpecsList">
-                    <!-- Injected dynamically via JS -->
-                  </ul>
-                </div>
-              </div>
-
-              <div class="modal-right">
-                <div class="modal-card-hud">
-                  <h4>Core Technologies</h4>
-                  <div class="modal-tags-container" id="modalTagsContainer">
-                    <!-- Injected dynamically via JS -->
-                  </div>
-
-                  <div class="modal-cta-group">
-                    <a href="/contact" class="btn-solid" style="width: 100%; text-align: center;">
-                      <i class="fa-solid fa-bolt"></i> Commission Similar Build
-                    </a>
-                    <button class="btn-outline modal-action-btn" id="modalShareBtn" style="width: 100%;">
-                      <i class="fa-solid fa-share-nodes"></i> Share Specification
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </main>
 
     <footer>
