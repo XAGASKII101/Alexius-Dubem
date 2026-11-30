@@ -8,10 +8,10 @@
 /* ---------- DESIGN TOKENS ---------- */
 :root {
   --bg: #0b0d11;
-  --bg-card: rgba(18, 22, 30, 0.72);
-  --bg-card-hover: rgba(26, 32, 44, 0.88);
-  --bg-surface: rgba(22, 26, 36, 0.75);
-  --bg-soft: rgba(255, 255, 255, 0.05);
+  --bg-card: #14171d;
+  --bg-card-hover: #191c24;
+  --bg-surface: #1a1d26;
+  --bg-soft: rgba(255, 255, 255, 0.04);
   --text: #f4f3ee;
   --text-muted: #8e94a0;
   --text-dim: #555b68;
@@ -140,7 +140,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
   background-size: 32px 32px;
   pointer-events: none;
   z-index: 0;
@@ -151,19 +151,7 @@ body::before {
   margin: 0 auto;
   padding: 0 32px;
   position: relative;
-  z-index: 5;
-}
-
-/* Glassmorphic 3D Card Backdrop Blur across all components */
-.project-card,
-.service-card,
-.approach-card,
-.trust-bar,
-.note-article-card,
-.x-post-card,
-.contact-direct-card {
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  z-index: 2;
 }
 
 /* ---------- HANDWRITTEN ANNOTATIONS (DOTTAA STYLE) ---------- */
@@ -3157,182 +3145,5 @@ body.light-theme .share-btn.share-x {
     width: 100%;
     justify-content: center;
     text-align: center;
-  }
-}
-
-/* ====================================================
-   FULL-PAGE 3D CINEMATIC WORLD & CAMERA TRANSITIONS
-   ==================================================== */
-
-.cinematic-3d-canvas {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.container {
-  position: relative;
-  z-index: 5;
-}
-
-/* 3D HUD CARD & WAYPOINT CONTROLS */
-.hero-hud-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  position: relative;
-  width: 100%;
-  max-width: 320px;
-}
-
-.photo-3d-sheen {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(200, 255, 0, 0.12) 0%, transparent 60%);
-  pointer-events: none;
-}
-
-.hud-status-badge {
-  position: absolute;
-  top: 10px;
-  right: -10px;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 5px 12px;
-  background: rgba(14, 17, 23, 0.88);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(200, 255, 0, 0.3);
-  border-radius: var(--radius-pill);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-  pointer-events: none;
-}
-
-.hud-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px var(--accent);
-}
-
-.hud-dot.pulse {
-  animation: hudPulse 1.8s infinite ease-in-out;
-}
-
-@keyframes hudPulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.4); opacity: 0.4; }
-}
-
-.hud-3d-waypoints {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-  margin-top: 18px;
-  width: 100%;
-}
-
-.btn-waypoint {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: rgba(20, 24, 32, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  padding: 7px 12px;
-  border-radius: var(--radius-pill);
-  cursor: pointer;
-  transition: all var(--transition);
-}
-
-.btn-waypoint:hover {
-  color: var(--accent);
-  border-color: rgba(200, 255, 0, 0.35);
-  background: rgba(200, 255, 0, 0.08);
-  transform: translateY(-2px);
-}
-
-.btn-waypoint.active {
-  color: var(--accent);
-  border-color: var(--accent);
-  background: var(--accent-soft);
-}
-
-/* 3D Perspective Project Cards */
-.project-card {
-  transform-style: preserve-3d;
-  will-change: transform;
-  transition: transform 0.15s ease-out, border-color var(--transition), box-shadow var(--transition);
-  background: rgba(20, 23, 29, 0.82) !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-}
-
-.project-card .project-img-box {
-  transform: translateZ(16px);
-  transform-style: preserve-3d;
-  position: relative;
-}
-
-.project-card .project-badge {
-  transform: translateZ(28px);
-}
-
-.project-card .project-title {
-  transform: translateZ(24px);
-}
-
-.project-card .arrow-icon-btn {
-  transform: translateZ(32px);
-}
-
-.project-card .project-tags {
-  transform: translateZ(18px);
-}
-
-.card-3d-glare {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  pointer-events: none;
-  border-radius: inherit;
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  z-index: 5;
-}
-
-/* Mobile Responsiveness for 3D HUD */
-@media (max-width: 640px) {
-  .hud-status-badge {
-    right: 0;
-    top: -12px;
-    font-size: 9px;
-  }
-
-  .btn-waypoint {
-    font-size: 10px;
-    padding: 6px 10px;
   }
 }

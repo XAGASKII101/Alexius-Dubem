@@ -84,8 +84,6 @@
 </head>
 
 <body>
-  <!-- FULL-PAGE 3D CINEMATIC WEBGL CANVAS (REAL OBJECTS & SCROLL TRANSITIONS) -->
-  <canvas id="cinematic-3d-canvas" class="cinematic-3d-canvas"></canvas>
 
   <!-- DESKTOP TOP PILL HEADER NAVIGATION -->
   <header>
@@ -175,29 +173,14 @@
           </div>
         </div>
 
-        <div class="hero-hud-wrapper">
+        <div style="display: flex; flex-direction: column; align-items: center; position: relative;">
           <div class="hero-photo-box">
             <div class="photo-frame">
               <img src="me.jpg" alt="Alexius Dubem - Software Developer and Systems Architect">
-              <div class="photo-3d-sheen"></div>
-            </div>
-            <!-- Floating Holographic Status -->
-            <div class="hud-status-badge">
-              <span class="hud-dot pulse"></span>
-              <span>CINEMATIC 3D ENGINE ACTIVE</span>
             </div>
           </div>
-
-          <!-- 3D Camera Tour Waypoints -->
-          <div class="hud-3d-waypoints">
-            <button class="btn-waypoint active" onclick="Cinematic3D.jumpToSection(0)"><i class="fa-solid fa-laptop-code"></i> 01 Rig</button>
-            <button class="btn-waypoint" onclick="Cinematic3D.jumpToSection(1)"><i class="fa-solid fa-layer-group"></i> 02 Monoliths</button>
-            <button class="btn-waypoint" onclick="Cinematic3D.jumpToSection(2)"><i class="fa-solid fa-server"></i> 03 Core</button>
-            <button class="btn-waypoint" onclick="Cinematic3D.jumpToSection(3)"><i class="fa-solid fa-satellite-dish"></i> 04 Beacon</button>
-          </div>
-
-          <p style="color: var(--text-muted); font-family: var(--font-mono); font-size: 11px; margin-top: 14px; text-align: center;">
-            [SCROLL TO FLY 3D CAMERA · DRAG TO TILT]
+          <p style="color: var(--text-muted); font-family: var(--font-mono); font-size: 12px; margin-top: 16px; text-align: center;">
+            [NG // LAGOS] — FOCUSED ON SPEED & QUALITY
           </p>
         </div>
       </section>
@@ -580,9 +563,6 @@
 
   <script type="module" src="/js/notes-engine.js"></script>
   <script src="/js/main.js"></script>
-  <!-- 3D CYBERNETIC WEBGL ENGINE -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="/js/scene-3d.js"></script>
 </body>
 
 </html>
